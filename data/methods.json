@@ -1,0 +1,8 @@
+{
+    "methods": {
+        "open": false,
+        "create": false,
+        "copy": false,
+        "move": false
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "preferences": {
+        "selectedModel": "mistral:7b",
+        "modelAttempts": 3,
+        "askRun": true,
+        "askRemove": true,
+        "askExit": true
+    }
+}

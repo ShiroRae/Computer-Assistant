@@ -1,0 +1,14 @@
+{
+    "saved_tasks": {
+        "Create Report.docx": {
+            "Intent": "create",
+            "Details": {
+                "Name": "Report.docx",
+                "Type": "File",
+                "Path": "%USERPROFILE%\\Documents"
+            }
+        }
+    }
+}
+
+
